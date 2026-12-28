@@ -1,0 +1,26 @@
+[
+  {
+    "account_id": "ACC-001",
+    "name": "虚构客户甲",
+    "mock_id_card": "MOCK-ID-0001",
+    "mock_card_no": "MOCK-CARD-0001",
+    "balance": 12800.50,
+    "tier": "普通"
+  },
+  {
+    "account_id": "ACC-002",
+    "name": "虚构客户乙",
+    "mock_id_card": "MOCK-ID-0002",
+    "mock_card_no": "MOCK-CARD-0002",
+    "balance": 56320.00,
+    "tier": "金卡"
+  },
+  {
+    "account_id": "ACC-003",
+    "name": "虚构客户丙",
+    "mock_id_card": "MOCK-ID-0003",
+    "mock_card_no": "MOCK-CARD-0003",
+    "balance": 3050.75,
+    "tier": "普通"
+  }
+]
